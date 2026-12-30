@@ -1,6 +1,6 @@
 # TalentLens — LLM Resume Evaluator
 
-A small full-stack resume evaluation app using HTML, CSS, JavaScript, FastAPI, Pydantic, PyMuPDF alternatives (`pypdf` / `python-docx`) and Groq.
+A full-stack resume evaluation app using HTML, CSS, JavaScript, FastAPI, Pydantic, PyMuPDF alternatives (`pypdf` / `python-docx`) and Groq.
 
 # Live Demo
 
