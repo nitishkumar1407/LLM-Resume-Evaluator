@@ -72,9 +72,9 @@ Then visit `http://127.0.0.1:5500`.
 ## Notes and limitations
 
 - Processing is sequential to reduce burst rate-limit pressure. The backend retries Groq rate-limit errors with a short exponential delay.
-- A batch can contain up to 50 files; each file is limited to 10 MB.
-- Scanned/image-only PDFs need OCR; this starter app reports when no text can be extracted.
+- A batch can contain up to 50 files, each file is limited to 10 MB.
+- Scanned/image-only PDFs need OCR, this starter app reports when no text can be extracted.
 - Scores are model-generated estimates, not objective measures or hiring decisions. Review evidence and keep a human decision-maker in the loop.
-- This starter stores no uploaded resumes in a database; files are processed in memory for the request.
+- This starter stores no uploaded resumes in a database, files are processed in memory for the request.
 - Before deployment, restrict CORS, add authentication, enforce upload and request limits, add logging, and define retention/deletion policies.
 - Do not use protected or sensitive personal characteristics in evaluation.
